@@ -7,7 +7,10 @@
 An e-commerce backend broken out of a monolith into four independent services behind an API gateway.
 Services talk through RabbitMQ events, each one owns its own database, and the whole system starts with one command.
 
-<!-- DEMO: drag a 20–40s screen recording here on github.com (docker compose up → place an order → saga in the logs → Grafana) -->
+<p align="center">
+  <img src="docs/demo.gif" alt="Placing orders through the gateway, the saga confirming and rejecting them, and the RabbitMQ queues" width="900">
+</p>
+<p align="center"><sub>Demo with Hebrew and English subtitles · <a href="docs/demo.webm">sharper video (webm)</a></sub></p>
 
 ## Highlights
 
