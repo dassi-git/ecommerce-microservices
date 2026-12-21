@@ -23,7 +23,7 @@ The order flow is choreography-based. The order service publishes an order event
 Product catalog requests are routed through Nginx to two catalog replicas so the system remains available even if one instance is stopped. The gateway also routes catalog traffic through the load balancer.
 
 ## ADRs
-- [docs/adr/adr-01-catalog-db.md](docs/adr/adr-01-catalog-db.md)
-- [docs/adr/adr-02-orders-db.md](docs/adr/adr-02-orders-db.md)
-- [docs/adr/adr-03-gateway-yarp.md](docs/adr/adr-03-gateway-yarp.md)
-- [docs/adr/adr-04-cache-redis.md](docs/adr/adr-04-cache-redis.md)
+- [docs/adr/adr-01-catalog-db.md](adr/adr-01-catalog-db.md)
+- [docs/adr/adr-02-orders-db.md](adr/adr-02-orders-db.md)
+- [docs/adr/adr-03-gateway-yarp.md](adr/adr-03-gateway-yarp.md)
+- [docs/adr/adr-04-cache-redis.md](adr/adr-04-cache-redis.md)
