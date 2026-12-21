@@ -29,7 +29,7 @@ if (!string.IsNullOrWhiteSpace(port))
 
 builder.Services.AddMassTransit(x =>
 {
-    x.SetKebabCaseEndpointNameFormatter();
+    x.SetEndpointNameFormatter(new KebabCaseEndpointNameFormatter("notification", false));
     x.AddConsumer<OrderPlacedConsumer>();
     x.AddConsumer<InventoryReservedConsumer>();
     x.AddConsumer<InventoryRejectedConsumer>();

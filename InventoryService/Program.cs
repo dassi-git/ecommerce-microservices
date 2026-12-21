@@ -40,7 +40,7 @@ if (messagingEnabled)
 {
     builder.Services.AddMassTransit(x =>
     {
-        x.SetKebabCaseEndpointNameFormatter();
+        x.SetEndpointNameFormatter(new KebabCaseEndpointNameFormatter("inventory", false));
         x.AddConsumer<OrderPlacedConsumer>();
         x.AddConsumer<OrderCancelledConsumer>();
         x.UsingRabbitMq((context, cfg) =>

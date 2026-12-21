@@ -39,7 +39,7 @@ builder.Services.AddDbContext<OrderDbContext>(options =>
 
 builder.Services.AddMassTransit(x =>
 {
-    x.SetKebabCaseEndpointNameFormatter();
+    x.SetEndpointNameFormatter(new KebabCaseEndpointNameFormatter("order", false));
     x.AddConsumer<InventoryReservedConsumer>();
     x.AddConsumer<InventoryRejectedConsumer>();
     x.UsingRabbitMq((context, cfg) =>
