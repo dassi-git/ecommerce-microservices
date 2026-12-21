@@ -130,7 +130,8 @@ services:
       test: ["CMD-SHELL", "(wget -qO- http://localhost:8080/health >/dev/null 2>&1 || curl -f http://localhost:8080/health >/dev/null 2>&1 || exit 1)"]
       interval: 10s
       timeout: 5s
-      retries: 3
+      retries: 5
+      start_period: 90s
 
   productcatalogservice:
     build:
@@ -154,7 +155,8 @@ services:
       test: ["CMD-SHELL", "(wget -qO- http://localhost:8080/health >/dev/null 2>&1 || curl -f http://localhost:8080/health >/dev/null 2>&1 || exit 1)"]
       interval: 10s
       timeout: 5s
-      retries: 3
+      retries: 5
+      start_period: 90s
 
   productcatalogservice-replica:
     build:
@@ -178,7 +180,8 @@ services:
       test: ["CMD-SHELL", "(wget -qO- http://localhost:8080/health >/dev/null 2>&1 || curl -f http://localhost:8080/health >/dev/null 2>&1 || exit 1)"]
       interval: 10s
       timeout: 5s
-      retries: 3
+      retries: 5
+      start_period: 90s
 
   orderservice:
     build:
@@ -202,7 +205,8 @@ services:
       test: ["CMD-SHELL", "(wget -qO- http://localhost:8080/health >/dev/null 2>&1 || curl -f http://localhost:8080/health >/dev/null 2>&1 || exit 1)"]
       interval: 10s
       timeout: 5s
-      retries: 3
+      retries: 5
+      start_period: 90s
 
   inventoryservice:
     build:
@@ -226,7 +230,8 @@ services:
       test: ["CMD-SHELL", "(wget -qO- http://localhost:8080/health >/dev/null 2>&1 || curl -f http://localhost:8080/health >/dev/null 2>&1 || exit 1)"]
       interval: 10s
       timeout: 5s
-      retries: 3
+      retries: 5
+      start_period: 90s
 
   notificationservice:
     build:
@@ -244,7 +249,8 @@ services:
       test: ["CMD-SHELL", "(wget -qO- http://localhost:8080/health >/dev/null 2>&1 || curl -f http://localhost:8080/health >/dev/null 2>&1 || exit 1)"]
       interval: 10s
       timeout: 5s
-      retries: 3
+      retries: 5
+      start_period: 90s
 
 volumes:
   grafana-data:
